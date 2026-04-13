@@ -1,0 +1,15 @@
+results/
+activations/
+checkpoints/
+Checkpoints/
+*.pth
+*.pt
+*.onnx
+__pycache__/
+*.pyc
+.DS_Store
+wandb/
+*.egg-info/
+dist/
+build/
+.env
